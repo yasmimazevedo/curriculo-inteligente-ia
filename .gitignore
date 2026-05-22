@@ -1,0 +1,5 @@
+venv/
+.env
+__pycache__/
+*.pyc
+curriculo_otimizado.docx
